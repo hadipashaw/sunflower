@@ -1,4 +1,4 @@
-[Uploading README.md…]()
+
 # Sunflower Flower
 
 An animated sunflower made with JavaScript and WebGL. The scene is built from thousands of small points and fine lines that come together to form the flowers, leaves, stems, and detailed seed patterns at the center of each flower. Subtle movement gives the whole composition a quiet, living feel.
